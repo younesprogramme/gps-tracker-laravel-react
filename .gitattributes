@@ -1,1 +1,35 @@
-# --------------------------------------------# 🧠 GitHub Linguist configuration# For Laravel + React (JavaScript dominant)# --------------------------------------------# Ignore backend files (Laravel) for language stats/backend/*.php linguist-detectable=false/backend/**/*.php linguist-detectable=false*.blade.php linguist-detectable=false*.php linguist-detectable=false# Count React & JS files as main language/frontend/*.js linguist-language=JavaScript/frontend/**/*.js linguist-language=JavaScript/frontend/*.jsx linguist-language=JavaScript/frontend/**/*.jsx linguist-language=JavaScript/frontend/*.ts linguist-language=TypeScript/frontend/**/*.ts linguist-language=TypeScript/frontend/*.tsx linguist-language=TypeScript/frontend/**/*.tsx linguist-language=TypeScript# Don't count vendor or build assets/vendor/* linguist-vendored/node_modules/* linguist-vendored/public/* linguist-vendored/frontend/node_modules/* linguist-vendored/frontend/dist/* linguist-vendored# Don't count config or lock files*.lock linguist-vendored*.json linguist-vendored*.env linguist-vendored# Keep README and JS visibleREADME.md linguist-documentation=false
+# --------------------------------------------
+# 🧠 GitHub Linguist configuration
+# For Laravel + React (JavaScript dominant)
+# --------------------------------------------
+
+# Ignore backend files (Laravel) for language stats
+/backend/*.php linguist-detectable=false
+/backend/**/*.php linguist-detectable=false
+*.blade.php linguist-detectable=false
+*.php linguist-detectable=false
+
+# Count React & JS files as main language
+/frontend/*.js linguist-language=JavaScript
+/frontend/**/*.js linguist-language=JavaScript
+/frontend/*.jsx linguist-language=JavaScript
+/frontend/**/*.jsx linguist-language=JavaScript
+/frontend/*.ts linguist-language=TypeScript
+/frontend/**/*.ts linguist-language=TypeScript
+/frontend/*.tsx linguist-language=TypeScript
+/frontend/**/*.tsx linguist-language=TypeScript
+
+# Don't count vendor or build assets
+/vendor/* linguist-vendored
+/node_modules/* linguist-vendored
+/public/* linguist-vendored
+/frontend/node_modules/* linguist-vendored
+/frontend/dist/* linguist-vendored
+
+# Don't count config or lock files
+*.lock linguist-vendored
+*.json linguist-vendored
+*.env linguist-vendored
+
+# Keep README and JS visible
+README.md linguist-documentation=false
